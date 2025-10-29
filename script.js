@@ -29,7 +29,6 @@ else if (value === 'C') {
       display.value = string;
     }
   });
-});
-
+});  
 //  calculator ends here
 document.body.style.backgroundColor = "lightblue";
